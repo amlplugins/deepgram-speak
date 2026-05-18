@@ -1,0 +1,16 @@
+/**
+ * @amlplugins/deepgram-speak
+ *
+ * Thin namespaced re-export of the native @deepgram/sdk SDK.
+ *
+ * Symmetry rule (.claude/rules/definitions/ageni.md): every @amlplugins/google-*
+ * package shares this shape — a single root index re-exporting the wrapped
+ * vendor SDK with zero domain modeling on top.
+ *
+ * Deepgram Speak (TTS) — Aura-2 text-to-speech with voice presets and low-latency streaming.
+ */
+
+import * as _sdk from "@deepgram/sdk";
+export * from "@deepgram/sdk";
+export { _sdk as sdk };
+export default _sdk;
